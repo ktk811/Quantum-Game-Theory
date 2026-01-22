@@ -19,3 +19,8 @@ This project explores the **Quantum Advantage** in social dilemmas under realist
 ## Citation
 If you use this code for your research, please cite our paper:
 > Paper ID 459: A Statistically Robust Analysis of the N-Player Quantum Public Goods Game on a Calibrated Noise Model.
+> 
+## Experimental Results
+The following figure showcases the results obtained from our simulations using the **FakeManilaV2** calibrated noise model. 
+
+![N-Player PGG Results](results.jpg)
